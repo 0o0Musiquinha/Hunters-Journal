@@ -1,0 +1,208 @@
+:root {
+  --cor-fundo: #1C1C1C;
+  --secundaria1: #434544;
+  --branca: #FFF;
+  --metal: #232323;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-color: var(--cor-fundo);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  border-radius: 16px;
+  border: 1px solid var(--branca);
+  display: flex;
+  gap: 8px;
+  padding: 4rem;
+  height: 720px;
+  width: 1400px;
+  position: relative;
+  align-items: center;
+}
+
+/* GRID COM SCROLL */
+.lista {
+  width: 26%;
+  height: 90%;
+  padding: 20px 15px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  place-items: center;
+}
+
+/* OCULTAR SCROLL DO CHROME */
+/* .lista ::-webkit-scrollbar {
+  display: none;
+} */
+
+/* IMAGENS */
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.imagem {
+  width: 42%;
+  height: 100%;
+  /* border: 1px solid white; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.imagem::before,
+.imagem::after {
+  content: "";
+  position: absolute;
+  top: 40px;
+  bottom: 40px;
+  width: 1px;
+  background: var(--branca);
+}
+
+/* Esquerda */
+.imagem::before {
+  left: 10px;
+}
+
+/* Direita */
+.imagem::after {
+  right: 10px;
+}
+
+.fundo-img {
+  width: 350px;
+  height: 440px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at center,
+      rgba(255, 255, 255, 0.18) 0%,
+      rgba(255, 255, 255, 0.10) 40%,
+      rgba(255, 255, 255, 0.03) 70%,
+      var(--cor-fundo) 100%);
+
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30%;
+  height: 100%;
+  /* border: 1px solid white; */
+  color: var(--branca);
+  text-align: center;
+  padding: 2rem;
+
+
+}
+
+.info h1 {
+  margin-bottom: 30px;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn {
+  background-color: var(--secundaria1);
+  padding: .8rem 3rem;
+  display: flex;
+  gap: 8px;
+  border: none;
+  color: var(--branca);
+  align-items: center;
+  border-radius: 8px;
+
+}
+
+.btn:hover {
+  cursor: pointer;
+  opacity: .8;
+}
+
+.btn_lista {
+  background-color: transparent;
+  border-radius: 100%;
+  border: 3px solid var(--branca);
+}
+
+.btn_lista:hover {
+  cursor: pointer;
+  opacity: .8;
+}
+
+/* BOTÃO DE ADICIONAR */
+.add-btn {
+  position: absolute;
+  left: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: #333;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.add-btn:hover {
+  background: #555;
+}
+
+dialog::backdrop {
+  background-color: rgb(0 0 0 / .5);
+}
+
+dialog {
+  font-size: 80px;
+  width: 1200px;
+  height: 600px;
+  border: none;
+  border-radius: .5rem;
+  box-shadow: 0 0 1em rgb(0 0 0 / .3);
+
+}
+
+input {
+  font-size: 30px;
+}
+
+.menu_dialog {
+  display: flex;
+  justify-content: space-around;
+  margin: 40px;
+}
+
+.btn_dialog {
+  font-size: 30px;
+}
